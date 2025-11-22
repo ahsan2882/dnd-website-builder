@@ -1,0 +1,11 @@
+<div class="flex flex-wrap items-center justify-center gap-8 pt-12 mb-8">
+    @for(stat of stats;track stat.id){
+    <div class="relative group">
+        <div class="absolute inset-0 bg-linear-to-r from-cyan-500/20 to-fuchsia-500/20 rounded-lg blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+        <div class="relative px-6 py-4 rounded-lg border border-white/10 bg-white/5 backdrop-blur-sm">
+            <div class="text-3xl text-white mb-1">{{stat.value}}</div>
+            <div class="text-sm text-gray-500">{{stat.label}}</div>
+        </div>
+    </div>
+    }
+</div>

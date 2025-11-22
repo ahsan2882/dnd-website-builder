@@ -1,0 +1,177 @@
+<div class="absolute inset-0">
+  <div
+    class="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-pulse"
+  ></div>
+  <div
+    class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl animate-pulse delay-1000"
+  ></div>
+</div>
+<div class="container mx-auto px-6">
+  <div class="grid lg:grid-cols-2 gap-20 items-center mb-32">
+    <div class="order-2 lg:order-1">
+      <div
+        class="relative rounded-2xl overflow-hidden shadow-2xl border border-gray-700"
+      >
+        <app-image-with-fallback
+          src="https://images.unsplash.com/photo-1628130235364-9e412ffaae5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzYzMTM4NzgwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+          alt="Creative workspace"
+          class="w-full h-auto"
+        ></app-image-with-fallback>
+        <div
+          class="absolute inset-0 bg-linear-to-t from-blue-600/40 to-transparent"
+        ></div>
+        <div
+          class="absolute top-6 right-6 px-4 py-2 rounded-lg bg-blue-500/90 backdrop-blur-sm text-white flex items-center gap-2 animate-bounce"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="h-5 w-5"
+            aria-hidden="true"
+          >
+            <path d="M14 4.1 12 6"></path>
+            <path d="m5.1 8-2.9-.8"></path>
+            <path d="m6 12-1.9 2"></path>
+            <path d="M7.2 2.2 8 5.1"></path>
+            <path
+              d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"
+            ></path>
+          </svg>
+          <span class="text-sm">Click & Drag</span>
+        </div>
+      </div>
+    </div>
+    <div class="order-1 lg:order-2 space-y-8">
+      <app-headline-tag
+        [headlineTagText]="headlineTagText1"
+        headlineClass="bg-purple-500/20 text-purple-300 border border-purple-500/30 mb-8"
+      ></app-headline-tag>
+      <h2 class="text-5xl md:text-6xl text-white leading-tight">
+        Design with complete creative freedom
+      </h2>
+      <p class="text-xl text-gray-300 leading-relaxed">
+        Our intuitive visual editor gives you pixel-perfect control. Edit
+        everything directly on the canvas with instant feedback and no code.
+      </p>
+      <div class="space-y-4">
+        @for(feature of showCaseFeatures;track $index){
+        <div
+          class="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-white/10 transition-all"
+        >
+          <div
+            class="flex h-8 w-8 items-center justify-center rounded-full bg-linear-to-br from-green-400 to-emerald-500 shrink-0"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="h-5 w-5 text-white"
+              aria-hidden="true"
+            >
+              <path d="M20 6 9 17l-5-5"></path>
+            </svg>
+          </div>
+          <span class="text-gray-200 text-lg">{{ feature }}</span>
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+  <div class="grid lg:grid-cols-2 gap-20 items-center">
+    <div class="space-y-8">
+      <app-headline-tag
+        headlineClass="bg-orange-500/20 text-orange-300 border border-orange-500/30 mb-8"
+        [headlineTagText]="headlineTagText2"
+      ></app-headline-tag>
+
+      <h2 class="text-5xl md:text-6xl text-white leading-tight">
+        Build faster with smart components
+      </h2>
+
+      <p class="text-xl text-gray-300 leading-relaxed">
+        Access a vast library of pre-built components or create your own. Simply
+        drag, drop, and customize—no coding knowledge required.
+      </p>
+      <div class="grid grid-cols-2 gap-6">
+        <div
+          class="p-8 rounded-2xl bg-linear-to-br from-blue-500/10 to-cyan-500/10 border border-blue-500/20 backdrop-blur-sm hover:border-blue-500/50 transition-all"
+        >
+          <div class="text-5xl mb-4">📦</div>
+          <div class="text-4xl text-white mb-2">500+</div>
+          <div class="text-gray-400">Ready Components</div>
+        </div>
+        <div
+          class="p-8 rounded-2xl bg-linear-to-br from-purple-500/10 to-pink-500/10 border border-purple-500/20 backdrop-blur-sm hover:border-purple-500/50 transition-all"
+        >
+          <div class="text-5xl mb-4">🎨</div>
+          <div class="text-4xl text-white mb-2">50+</div>
+          <div class="text-gray-400">Design Templates</div>
+        </div>
+        <div
+          class="p-8 rounded-2xl bg-linear-to-br from-orange-500/10 to-red-500/10 border border-orange-500/20 backdrop-blur-sm hover:border-orange-500/50 transition-all"
+        >
+          <div class="text-5xl mb-4">⚡</div>
+          <div class="text-4xl text-white mb-2">10x</div>
+          <div class="text-gray-400">Faster Build</div>
+        </div>
+        <div
+          class="p-8 rounded-2xl bg-linear-to-br from-green-500/10 to-emerald-500/10 border border-green-500/20 backdrop-blur-sm hover:border-green-500/50 transition-all"
+        >
+          <div class="text-5xl mb-4">💾</div>
+          <div class="text-4xl text-white mb-2">∞</div>
+          <div class="text-gray-400">Custom Saves</div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="relative rounded-2xl overflow-hidden shadow-2xl border border-gray-700"
+    >
+      <app-image-with-fallback
+        src="https://images.unsplash.com/photo-1623679072629-3aaa0192a391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjBkZXNrfGVufDF8fHx8MTc2MzA5NDMxOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+        alt="Component library"
+        class="w-full h-auto"
+      ></app-image-with-fallback>
+      <div
+        class="absolute inset-0 bg-linear-to-t from-purple-600/40 to-transparent"
+      ></div>
+      <div
+        class="absolute bottom-6 left-6 px-4 py-2 rounded-lg bg-purple-500/90 backdrop-blur-sm text-white flex items-center gap-2"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="h-4 w-4"
+          aria-hidden="true"
+        >
+          <path d="M12 2v20"></path>
+          <path d="m15 19-3 3-3-3"></path>
+          <path d="m19 9 3 3-3 3"></path>
+          <path d="M2 12h20"></path>
+          <path d="m5 9-3 3 3 3"></path>
+          <path d="m9 5 3-3 3 3"></path>
+        </svg>
+        <span class="text-sm">Drag to Canvas</span>
+      </div>
+    </div>
+  </div>
+</div>

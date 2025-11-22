@@ -1,0 +1,9 @@
+<div
+  [class]="
+    'inline-flex items-center gap-2 px-6 py-3 rounded-full ' + headlineClass
+  "
+>
+  <ng-content select="[beforeText]"></ng-content>
+  <span [class]="textClass + ' text-sm'">{{ headlineTagText }}</span>
+  <ng-content select="[afterText]"></ng-content>
+</div>

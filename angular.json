@@ -5,7 +5,15 @@
   "projects": {
     "website-builder": {
       "projectType": "application",
-      "schematics": {},
+      "schematics": {
+        "@schematics/angular:component": {
+          "changeDetection": "OnPush",
+          "style": "css",
+          "skipTests": false,
+          "inlineStyle": false,
+          "inlineTemplate": false
+        }
+      },
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
@@ -22,6 +30,7 @@
               }
             ],
             "styles": [
+              "src/custom-theme.scss",
               "src/styles.css"
             ]
           },
@@ -81,5 +90,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "39cf03f1-87ac-4455-a2b9-cdc529f74bb3"
   }
 }

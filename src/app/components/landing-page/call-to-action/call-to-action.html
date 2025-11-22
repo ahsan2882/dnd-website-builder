@@ -1,0 +1,129 @@
+<div
+  class="absolute inset-0 bg-linear-to-br from-blue-600 via-purple-600 to-pink-600"
+>
+  <div
+    class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0zNiAxOGMzLjMxNCAwIDYgMi42ODYgNiA2cy0yLjY4NiA2LTYgNi02LTIuNjg2LTYtNiAyLjY4Ni02IDYtNnoiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xIi8+PC9nPjwvc3ZnPg==')] opacity-20"
+  ></div>
+  <div
+    class="absolute top-0 left-1/4 w-96 h-96 bg-white/10 rounded-full blur-3xl animate-pulse"
+  ></div>
+  <div
+    class="absolute bottom-0 right-1/4 w-96 h-96 bg-white/10 rounded-full blur-3xl animate-pulse delay-1000"
+  ></div>
+</div>
+<div class="container mx-auto px-6 relative z-10">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center space-y-10 mb-16">
+      <app-headline-tag
+        headlineClass="bg-white/20 backdrop-blur-sm border border-white/30 mb-10"
+        textClass="text-white"
+        [headlineTagText]="headlineTagText"
+      >
+        <svg
+          beforeText
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="h-5 w-5 text-white"
+          aria-hidden="true"
+        >
+          <path
+            d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+          ></path>
+          <path d="M20 2v4"></path>
+          <path d="M22 4h-4"></path>
+          <circle cx="4" cy="20" r="2"></circle>
+        </svg>
+      </app-headline-tag>
+      <h2 class="text-5xl md:text-6xl lg:text-7xl text-white leading-tight">
+        Ready to build something amazing?
+      </h2>
+      <p class="text-2xl text-white/90 max-w-3xl mx-auto leading-relaxed">
+        Join thousands of creators who are already building stunning websites
+        with our no-code drag & drop builder. Start for free, no credit card
+        required.
+      </p>
+    </div>
+    <div class="flex flex-col sm:flex-row gap-6 justify-center mb-16">
+      <app-custom-button
+        [buttonText]="startButton"
+        customClass="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] h-10 rounded-md has-[>svg]:px-4 text-xl px-12 py-8 bg-white text-blue-600 hover:bg-gray-100 shadow-2xl hover:shadow-white/20 transition-all hover:scale-105"
+      >
+        <svg
+          afterText
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="ml-2 h-6 w-6"
+          aria-hidden="true"
+        >
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </app-custom-button>
+      <app-custom-button
+        [buttonText]="startButton"
+        customClass="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] bg-background hover:text-accent-foreground h-10 rounded-md has-[>svg]:px-4 text-xl px-12 py-8 border-2 border-white text-white hover:bg-white/10 backdrop-blur-sm transition-all hover:scale-105"
+      >
+      </app-custom-button>
+    </div>
+    <div
+      class="flex flex-col sm:flex-row items-center justify-center gap-8 text-white/90"
+    >
+      <div class="flex items-center gap-3">
+        <div
+          class="flex h-10 w-10 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm"
+        >
+          <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              fill-rule="evenodd"
+              d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+              clip-rule="evenodd"
+            ></path>
+          </svg>
+        </div>
+        <span class="text-lg">Free forever plan</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <div
+          class="flex h-10 w-10 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm"
+        >
+          <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              fill-rule="evenodd"
+              d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+              clip-rule="evenodd"
+            ></path>
+          </svg>
+        </div>
+        <span class="text-lg">No credit card needed</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <div
+          class="flex h-10 w-10 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm"
+        >
+          <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              fill-rule="evenodd"
+              d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+              clip-rule="evenodd"
+            ></path>
+          </svg>
+        </div>
+        <span class="text-lg">Cancel anytime</span>
+      </div>
+    </div>
+  </div>
+</div>
