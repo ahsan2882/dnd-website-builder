@@ -1,0 +1,35 @@
+<div class="min-h-screen bg-white">
+  <div class="relative min-h-screen overflow-hidden bg-black">
+    <app-nav-menu></app-nav-menu>
+    <div class="absolute inset-0">
+      <div
+        class="absolute inset-0 bg-[linear-gradient(to_right,#0a0a0a_1px,transparent_1px),linear-gradient(to_bottom,#0a0a0a_1px,transparent_1px)] bg-size-[4rem_4rem] mask-[radial-gradient(ellipse_80%_50%_at_50%_0%,#000,transparent)]"
+      ></div>
+      <div
+        class="absolute inset-0 bg-linear-to-b from-cyan-500/10 via-transparent to-transparent"
+      ></div>
+    </div>
+    <div
+      class="absolute top-20 left-10 w-72 h-72 bg-cyan-500/30 rounded-full blur-[100px] animate-pulse"
+    ></div>
+    <div
+      class="absolute top-40 right-20 w-96 h-96 bg-fuchsia-500/20 rounded-full blur-[120px] animate-pulse delay-1000"
+    ></div>
+    <div
+      class="absolute top-160 left-64 w-80 h-80 bg-violet-500/20 rounded-full blur-[100px] animate-pulse delay-500"
+    ></div>
+    <app-hero-section></app-hero-section>
+  </div>
+  <section class="py-28 bg-linear-to-b from-white via-gray-50 to-white">
+    <app-features-section></app-features-section>
+  </section>
+  <section
+    class="py-32 bg-linear-to-b from-gray-950 via-gray-900 to-gray-950 relative overflow-hidden"
+  >
+    <app-showcase></app-showcase>
+  </section>
+  <section class="py-32 relative overflow-hidden">
+    <app-call-to-action></app-call-to-action>
+  </section>
+  <app-footer></app-footer>
+</div>
